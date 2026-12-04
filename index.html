@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RKM's Home | AI Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<!-- RKM STUDENTS HOME LANDING PAGE -->
+
+<header class="site-header">
+    <div class="site-brand">
+        <div class="brand-emblem">ॐ</div>
+        <div>
+            <h2>RAMAKRISHNA MISSION</h2>
+            <p>STUDENTS' HOME, MYLAPORE</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="https://www.rkmshome.org/">About Us</a>
+        <a href="https://www.rkmshome.org/">Institutions</a>
+        <a href="https://www.rkmshome.org/">Activities</a>
+    </nav>
+</header>
+
+<main>
+    <section class="institution-hero" id="home">
+
+        <p class="eyebrow">
+            ESTABLISHED 1905 · MYLAPORE, CHENNAI
+        </p>
+
+        <h1>
+            Ramakrishna Mission
+            <span>Students' Home</span>
+        </h1>
+
+        <p class="institution-description">
+            A place dedicated to education, character building
+            and service to humanity, inspired by the ideals
+            of Sri Ramakrishna and Swami Vivekananda.
+        </p>
+
+        <a href="https://www.rkmshome.org/"
+           class="website-button">
+            Explore Our Website →
+        </a>
+
+    </section>
+
+    <section class="welcome-section">
+        <h2>Welcome to Students' Home</h2>
+        <p>
+            Discover our educational institutions, history,
+            student activities and community services.
+        </p>
+    </section>
+</main>
+
+
+    <!-- FLOATING CHAT ICON -->
+    <button class="chat-launcher" id="chatLauncher"
+        aria-label="Open AI chatbot">
+        <span id="launcherIcon">💬</span>
+    </button>
+
+
+    <!-- CHATBOT WIDGET -->
+    <div class="chat-widget" id="chatWidget">
+
+        <!-- HEADER -->
+        <header class="chat-header">
+
+            <div class="brand">
+
+                <div class="brand-logo">R</div>
+
+                <div class="brand-info">
+                    <h3>RKM's Home</h3>
+                    <p><span class="online-dot"></span> AI Assistant Online</p>
+                </div>
+
+            </div>
+
+            <div class="header-actions">
+
+                <button id="newChat" title="New Chat">
+                    ↻
+                </button>
+
+                <button id="closeWidget" title="Close Chat">
+                    ×
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- CHAT AREA -->
+        <main class="chat-area" id="chatArea">
+
+            <!-- WELCOME SCREEN -->
+            <section class="welcome" id="welcome">
+
+                <div class="welcome-icon">
+                    ✦
+                </div>
+
+                <h2>How can I help you?</h2>
+
+                <p>
+                    Welcome to RKM's Home AI Assistant.
+                    Ask me anything and let's get started!
+                </p>
+
+                <!-- SUGGESTIONS -->
+                <div class="suggestions">
+
+                    <button class="suggestion">
+                        Explain artificial intelligence
+                    </button>
+
+                    <button class="suggestion">
+                        Explain cloud computing
+                    </button>
+
+                    <button class="suggestion">
+                        Give me programming ideas
+                    </button>
+
+                    <button class="suggestion">
+                        Write a professional email
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- MESSAGES -->
+            <section class="messages" id="messages"></section>
+
+        </main>
+
+
+        <!-- INPUT SECTION -->
+        <footer class="input-section">
+
+            <div class="input-box">
+
+                <textarea
+                    id="userInput"
+                    placeholder="Ask anything..."
+                    rows="1"
+                    aria-label="Type your message">
+                </textarea>
+
+                <button id="sendBtn" title="Send Message">
+                    ➤
+                </button>
+
+            </div>
+
+            <p class="disclaimer">
+                Powered by Google Gemini AI
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
